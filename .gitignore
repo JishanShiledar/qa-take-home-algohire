@@ -1,0 +1,24 @@
+# Secrets - never commit
+.env
+*.env
+!.env.example
+*postman_environment*.json
+!api/environment.example.json
+
+# The assessment brief itself (not ours to publish)
+take-home_assessment*.pdf
+
+# Automation artefacts
+node_modules/
+automation/test-results/
+automation/playwright-report/
+automation/newman/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# my own helper screenshots, not evidence
+Guide/
